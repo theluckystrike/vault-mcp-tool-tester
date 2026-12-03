@@ -1,0 +1,126 @@
+.bts-root {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.bts-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 8px;
+}
+
+.bts-title {
+	margin: 0;
+}
+
+.bts-subtitle {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.bts-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.bts-banner {
+	padding: 8px 12px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.bts-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 8px;
+}
+
+.bts-kpi-card {
+	padding: 10px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+}
+
+.bts-kpi-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.bts-kpi-value {
+	font-size: var(--font-ui-medium);
+	font-weight: 600;
+	margin-top: 4px;
+}
+
+.bts-entry-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.bts-entry-card {
+	padding: 10px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+}
+
+.bts-card-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 8px;
+}
+
+.bts-card-meta {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin-top: 4px;
+}
+
+.bts-badge {
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: var(--font-ui-smaller);
+	font-weight: 600;
+}
+
+.bts-badge-clear {
+	background: var(--color-green);
+	color: var(--text-on-accent);
+}
+
+.bts-badge-blocked {
+	background: var(--color-orange);
+	color: var(--text-on-accent);
+}
+
+.bts-badge-critical {
+	background: var(--color-red);
+	color: var(--text-on-accent);
+}
+
+.bts-member-section {
+	margin-top: 8px;
+}
+
+.bts-member-row {
+	display: flex;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 6px 0;
+	border-bottom: 1px solid var(--background-modifier-border);
+	font-size: var(--font-ui-small);
+}
+
+.bts-empty {
+	padding: 16px;
+	color: var(--text-muted);
+	text-align: center;
+}
